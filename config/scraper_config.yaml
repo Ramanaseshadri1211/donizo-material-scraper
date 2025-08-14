@@ -1,0 +1,7 @@
+
+leroymerlin:
+  tiles: "https://www.leroymerlin.fr/recherche/tiles?page={page}"
+  sinks: "https://www.leroymerlin.fr/recherche/sinks?page={page}"
+castorama:
+  tiles: "https://www.castorama.fr/recherche?text=tiles&page={page}"
+  sinks: "https://www.castorama.fr/recherche?text=sinks&page={page}"
